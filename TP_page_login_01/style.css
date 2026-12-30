@@ -1,0 +1,52 @@
+body{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(255, 252, 249);
+
+}
+.cont{
+  width: 450px;
+  height: 45vh;
+  background-color: antiquewhite;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0px 0px 20px rgb(74, 74, 74);
+}
+.cont h2{
+  color: rgb(123, 123, 123);
+  text-align: center;
+  font-size: 35px;
+
+}
+.cont input{
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: rgb(177, 177, 177);
+  border: none;
+  outline: none;
+}
+.cont input::placeholder{
+  font-size: 15px;
+  color: rgb(49, 49, 49);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.cont label{
+  color: rgb(1, 1, 1);
+  font-size: 20px;
+  margin: 5px 0px 10px 10px ;
+  font-weight: 150px;
+  opacity: 50%;
+}
+.cont .btn{
+  background-color: blue;
+  padding: 10px;
+  color: white;
+  font-size: 15px;
+  margin-top: 10px;
+  margin-left: 10px;
+}
